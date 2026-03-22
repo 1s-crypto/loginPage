@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login Page</title>
+    <link rel="stylesheet" href="style.css" />
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  </head>
+  <body> 
+    <ul class="theme">
+        <li><i class="fa fa-lightbulb fa-2x icon"></i></li>
+    </ul>
+    <form action="" class="form-contain">
+        <span class="sign-in">SignIn<i class="fa fa-user"></i></span>
+        <div class="input-field">
+            <span class="name">
+                <input type="text" name="text" id="text" required >
+                <label for="text">Username
+                </label>
+            </span>
+            <span class="email">
+                <input type="email" name="text" id="email" required placeholder=" ">
+                <label for="email">Email
+                </label>
+            </span>
+            <span class="password">
+                <i class="fa fa-eye pass-icon"></i>
+                <input type="password" name="text" id="password" required>
+                <label for="password">Password
+                </label>
+            </span>
+        </div>
+        <a href="#" class="forgot">Forgotten password?</a>
+        <div class="res-sub">
+            <button type="reset">Reset</button>
+            <button type="submit">Login</button>
+        </div> 
+    </form>
+    <script src="index.js"></script>
+  </body>
+</html>
